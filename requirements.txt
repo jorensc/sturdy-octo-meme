@@ -1,0 +1,3 @@
+# Packages used by the Bandit and Semgrep baseline runs.
+bandit==1.9.4
+semgrep==1.185.0
